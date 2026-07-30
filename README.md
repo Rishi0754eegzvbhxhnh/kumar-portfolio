@@ -1,4 +1,4 @@
 # kumar-portfolio
 Hello World!
 Hello kumar
-ok ok 
+Learning new trends in Software
